@@ -1,1 +1,45 @@
-Welcome to the skdue-voter wiki!
+# Welcome to the skdue-voter wiki!
+
+This project, a part of "Software Process and Project Management", is about developing an election system based on Thailand's current system.
+This project consists of three module which are voter, election committee, and government.
+Our team is responsible for voter module and for cooperate with other two lovely groups which work for the remaining modules.
+
+# Members & Roles
+
+|Member                                           |Role         |
+|-------------------------------------------------|-------------|
+|[Patkamon](https://github.com/patkamon)          |Product Owner|
+|[Natchanon](https://github.com/natchanon-space)  |Scrum Master |
+|[Ditthapong](https://github.com/HuskyIsHere)     |Developer    |
+|[Kittison](https://github.com/touchtool)         |Developer    |
+|[Thanabardi](https://github.com/Thanabardi)      |Developer    |
+|[Fredric Jörnelius](https://github.com/Jornelius)|Developer    |
+
+# Configuration Management Policies
+
+For the document storage, we use the following services by the following reasons:
+* Github Wiki -- simple static documents with no complex graphic, document portal
+* Google Services -- documents that require some change over time
+
+Here are our agreements on changing of documents:
+1. Always ask before make some change.
+2. For all major changes we've made, we must change log along with reasons of changing.
+
+|Document       |Product Owner|Scrum Master|Developer|
+|---------------|-------------|------------|---------|
+|User Stories   |✔️|✔️||
+|Project Board  |✔️|✔️|✔️|
+|GRANTT Chart   ||✔️||
+|Developer Guidelines||✔️|✔️|
+|Presentations  |✔️|✔️|✔️|
+|Source Code    |✔️|✔️|✔️|
+> Note: check refers to able to edit
+
+# Document Portal
+* [Project Figma & Application Template](https://www.figma.com/file/Rgi7Ym29UOfvLjQgv9JgrB/Project-board?node-id=0%3A1)
+* [User Stories](https://docs.google.com/document/d/1yxhG54Q_1DSEDDjeTtRdSQTjoteiLOgKfj8e-937LBA/edit?usp=sharing)
+* [Example of Expected APIs and SSD](https://gist.github.com/natchanon-space/225f61290e2d9f7f3eb96efcafa95b18)
+* [1st Progress Report](https://docs.google.com/presentation/d/13Loz8JsK9ImOhzHVoFTbtdgMrRiCPp7Azk2AubDFc88/edit?usp=sharing)
+* [PERT Diagram](https://drive.google.com/file/d/1B_BgjJI7NThDByAUVK-r0JaZsalj7y8R/view?usp=sharing)
+* [GRANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
+* [Project Board](https://github.com/orgs/skdue-voter/projects/2)
