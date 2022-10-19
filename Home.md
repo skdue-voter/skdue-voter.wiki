@@ -25,10 +25,10 @@ Here are our agreements on changing of documents:
 1. Always ask before make some change.
 2. For all major changes we've made, we must change log along with reasons of changing.
 
-|Document       |Product Owner|Scrum Master|Developer|
-|---------------|-------------|------------|---------|
+|Document       |Product Owner|Scrum Master|Developer|Note|
+|---------------|-------------|------------|---------|----|
 |User Stories   |✔️|✔️||
-|Project Board  |✔️|✔️|✔️|
+|Project Board  |✔️|✔️|✔️|Only scrum master can create new tasks|
 |GRANTT Chart   ||✔️||
 |Developer Guidelines||✔️|✔️|
 |Presentations  |✔️|✔️|✔️|
