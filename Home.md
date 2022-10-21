@@ -15,16 +15,25 @@ Our team is responsible for voter module and for cooperate with other two lovely
 |[Thanabardi](https://github.com/Thanabardi)      |Developer    |
 |[Fredric Jörnelius](https://github.com/Jornelius)|Developer    |
 
-# Configuration Management Policies
+Government: Catnip
+Election Commit: [Sankasaint](https://github.com/HelloYeew/sankasaint-ec)
+
+# Configuration Management
 
 For the document storage, we use the following services by the following reasons:
 * Github Wiki -- simple static documents with no complex graphic, document portal
 * Google Services -- documents that require some change over time
 
-Here are our agreements on changing of documents:
-1. Always ask before make some change.
-2. For all major changes we've made, we must change log along with reasons of changing.
+## Change Control
 
+1. Identification and Initiation -- Change requestor should be kept informed
+2. Assessment and Analysis -- Make sure that all requests for change are assessed in a structured way for analyzing possible impacts
+3. Approval -- It’s a good idea to get official approval from a product owner as well 
+4. Implementation -- Make the change happen!
+5. Documentation -- Whenever system changes are implemented the procedures and associated document should update accordingly
+
+
+## Configuration Items and Access Control
 |Document       |Product Owner|Scrum Master|Developer|Note|
 |---------------|-------------|------------|---------|----|
 |User Stories   |✔️|✔️||
@@ -43,3 +52,4 @@ Here are our agreements on changing of documents:
 * [PERT Diagram](https://drive.google.com/file/d/1B_BgjJI7NThDByAUVK-r0JaZsalj7y8R/view?usp=sharing)
 * [GRANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
 * [Project Board](https://github.com/orgs/skdue-voter/projects/2)
+* [Configuration Management](https://docs.google.com/presentation/d/19CRr2KPFgRiXIWiaEOmZryBXT6ktuwjYZGyeX7S0ORE/edit#slide=id.g16e8418a779_0_15)
