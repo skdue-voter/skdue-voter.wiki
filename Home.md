@@ -17,7 +17,7 @@ Our team is responsible for voter module and for cooperate with other two lovely
 
 Government: [Catnip](https://github.com/Catnip-Govenment-Module/government-catnip)
 
-Election Commit: [Sankasaint](https://github.com/HelloYeew/sankasaint-ec)
+Election Commit: [Sankasaint](https://github.com/HelloYeew/sankasaint-ec) [Doc](https://drive.google.com/drive/folders/1qVNQSHZkQW3eBeUTBEBA6a-EMvqPu7ZN?usp=sharing)
 
 # Configuration Management
 
