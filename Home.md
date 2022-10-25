@@ -46,11 +46,17 @@ For the document storage, we use the following services by the following reasons
 > Note: check refers to able to edit
 
 # Document Portal
-* [Project Figma & Application Template](https://www.figma.com/file/Rgi7Ym29UOfvLjQgv9JgrB/Project-board?node-id=0%3A1)
+
+## Configuration Items
 * [User Stories](https://docs.google.com/document/d/1yxhG54Q_1DSEDDjeTtRdSQTjoteiLOgKfj8e-937LBA/edit?usp=sharing)
-* [Example of Expected APIs and SSD](https://gist.github.com/natchanon-space/225f61290e2d9f7f3eb96efcafa95b18)
-* [1st Progress Report](https://docs.google.com/presentation/d/13Loz8JsK9ImOhzHVoFTbtdgMrRiCPp7Azk2AubDFc88/edit?usp=sharing)
-* [PERT Diagram](https://drive.google.com/file/d/1B_BgjJI7NThDByAUVK-r0JaZsalj7y8R/view?usp=sharing)
-* [GRANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
 * [Project Board](https://github.com/orgs/skdue-voter/projects/2)
-* [Configuration Management](https://docs.google.com/presentation/d/19CRr2KPFgRiXIWiaEOmZryBXT6ktuwjYZGyeX7S0ORE/edit#slide=id.g16e8418a779_0_15)
+* [GRANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
+
+## Presentations
+* [1st Progress Report](https://docs.google.com/presentation/d/13Loz8JsK9ImOhzHVoFTbtdgMrRiCPp7Azk2AubDFc88/edit?usp=sharing)
+* [Configuration Management (Preparation for 2nd Progress Report)](https://docs.google.com/presentation/d/19CRr2KPFgRiXIWiaEOmZryBXT6ktuwjYZGyeX7S0ORE/edit#slide=id.g16e8418a779_0_15)
+
+## Other Documents
+* [Project Figma & Application Template](https://www.figma.com/file/Rgi7Ym29UOfvLjQgv9JgrB/Project-board?node-id=0%3A1)
+* [Example of Expected APIs and SSD](https://gist.github.com/natchanon-space/225f61290e2d9f7f3eb96efcafa95b18)
+* [PERT Diagram](https://drive.google.com/file/d/1B_BgjJI7NThDByAUVK-r0JaZsalj7y8R/view?usp=sharing)
