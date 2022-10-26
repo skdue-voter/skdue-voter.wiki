@@ -15,7 +15,7 @@ Our team is responsible for voter module and for cooperate with other two lovely
 |[Thanabardi](https://github.com/Thanabardi)      |Developer    |
 |[Fredric Jörnelius](https://github.com/Jornelius)|Developer    |
 
-Government: [Catnip](https://github.com/Catnip-Govenment-Module/government-catnip)
+Government: [Catnip](https://github.com/Catnip-Govenment-Module/government-catnip) [Doc](https://drive.google.com/drive/folders/1asSq3JHVh8zqKiG9I10Qe4WSYjbT86cQ) [Github Page](https://catnip-govenment-module.github.io/government-catnip/#/api_path)
 
 Election Commit: [Sankasaint](https://github.com/HelloYeew/sankasaint-ec) [Doc](https://drive.google.com/drive/folders/1qVNQSHZkQW3eBeUTBEBA6a-EMvqPu7ZN?usp=sharing)
 
