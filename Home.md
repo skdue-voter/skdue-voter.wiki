@@ -39,7 +39,7 @@ For the document storage, we use the following services by the following reasons
 |---------------|-------------|------------|---------|----|
 |User Stories   |✔️|✔️||
 |Project Board  |✔️|✔️|✔️|Only scrum master can create new tasks|
-|GRANTT Chart   ||✔️||
+|GANTT Chart   ||✔️||
 |Developer Guidelines||✔️|✔️|
 |Presentations  |✔️|✔️|✔️|
 |Source Code    |✔️|✔️|✔️|
@@ -50,7 +50,7 @@ For the document storage, we use the following services by the following reasons
 ## Configuration Items
 * [User Stories](https://docs.google.com/document/d/1yxhG54Q_1DSEDDjeTtRdSQTjoteiLOgKfj8e-937LBA/edit?usp=sharing)
 * [Project Board](https://github.com/orgs/skdue-voter/projects/2)
-* [GRANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
+* [GANTT Chart](https://docs.google.com/spreadsheets/d/14sLybnfKFgTYYOgDZGNuFiqftWSjp4NzWfblqYN_Fxw/edit#gid=0)
 
 ## Presentations
 * [1st Progress Report](https://docs.google.com/presentation/d/13Loz8JsK9ImOhzHVoFTbtdgMrRiCPp7Azk2AubDFc88/edit?usp=sharing)
