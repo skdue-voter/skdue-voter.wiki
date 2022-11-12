@@ -61,3 +61,4 @@ For the document storage, we use the following services by the following reasons
 * [Project Figma & Application Template](https://www.figma.com/file/Rgi7Ym29UOfvLjQgv9JgrB/Project-board?node-id=0%3A1)
 * [Example of Expected APIs and SSD](https://gist.github.com/natchanon-space/225f61290e2d9f7f3eb96efcafa95b18)
 * [PERT Diagram](https://drive.google.com/file/d/1B_BgjJI7NThDByAUVK-r0JaZsalj7y8R/view?usp=sharing)
+* [Process Measure and SSD](https://docs.google.com/document/d/1ejiwZfopGE4d7baa_Gby0V21M-xtGdHTbvb8-yBjmxI/edit?usp=sharing)
