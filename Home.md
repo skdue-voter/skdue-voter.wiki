@@ -56,6 +56,9 @@ For the document storage, we use the following services by the following reasons
 * [1st Progress Report](https://docs.google.com/presentation/d/13Loz8JsK9ImOhzHVoFTbtdgMrRiCPp7Azk2AubDFc88/edit?usp=sharing)
 * [Configuration Management (Preparation for 2nd Progress Report)](https://docs.google.com/presentation/d/19CRr2KPFgRiXIWiaEOmZryBXT6ktuwjYZGyeX7S0ORE/edit#slide=id.g16e8418a779_0_15)
 * [2nd Progress Report](https://docs.google.com/presentation/d/14ubd4fdRg9uP0jTTHFLy3zBtxlHL-0RH1hhcjKzEo4U/edit#slide=id.g1780e56272a_0_0)
+* [Process Measures](https://docs.google.com/presentation/d/1g-8qhzQdgloRPRLZPC7pEw7oETCoIO3Nq59TZJzQEss/edit?usp=sharing
+)
+* [collective actions](https://docs.google.com/presentation/d/16lgOZNnUiGUKOrdlxO4Gqoi0oId_kWA3TiIeAfEY_ps/edit?usp=sharing)
 
 ## Other Documents
 * [Project Figma & Application Template](https://www.figma.com/file/Rgi7Ym29UOfvLjQgv9JgrB/Project-board?node-id=0%3A1)
